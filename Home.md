@@ -1,5 +1,5 @@
 # **Pikax wiki**
-
+> # this is unfinsihed and outdated
 
 > # **Pikax.py**
 ## Pixiv Class
