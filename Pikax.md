@@ -1,7 +1,6 @@
-# **Pikax wiki**
+
 > # this is unfinsihed and outdated
 
-> # **Pikax.py**
 ## Pixiv Class
 - init 
   - params: `__init__(self)`
